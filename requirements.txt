@@ -1,0 +1,2 @@
+#No external dependencies required!
+#Just Python 3.6+ with tkinter(usually comes with python)
